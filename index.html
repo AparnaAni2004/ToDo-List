@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO List</title>
+    <link rel="stylesheet"
+        href="https://png.pngtree.com/png-vector/20190930/ourmid/pngtree-to-do-list-icon-cartoon-style-png-image_1768114.jpg">
+    <!-- tailwindcss -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="script.js"></script>
+</head>
+
+<body class="bg-blue-200 ">
+
+    <div class="flex ...">
+        <div class="w-2/5 p-30">
+            <img src="https://media.istockphoto.com/id/1746104990/vector/3d-paper-clipboard-task-management-todo-check-list.jpg?s=612x612&w=0&k=20&c=o-7iI3IMEaBTS0oWZHG-YVgwcpEf8YlLdJB0qnJKMGU="
+                alt="">
+        </div>
+        <div class="w-3/5 p-30">
+            <p class="text-4xl fw-bold text-center text-blue-600">My ToDo List</p>
+
+
+
+            <form class="flex items-center max-w-sm mx-auto mt-6">
+
+                <div class="relative w-full">
+                    <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+
+                        <img src="https://png.pngtree.com/png-clipart/20210815/original/pngtree-notepad-mission-icon-task-item-with-pencil-for-game-png-image_6635689.jpg"
+                            width="20px" alt="">
+                    </div>
+                    <input id="taskInput" type="text" id="simple-search"
+                        class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full ps-10 p-2.5 "
+                        placeholder="Enetr Your List" required />
+                </div>
+                <button onclick="addTask()" type="button" class="p-2.5 ms-2 text-sm font-medium text-white rounded-lg ">
+
+                    <i class="fa-solid fa-plus text-blue-600"></i>
+
+                </button>
+            </form>
+            <ul id="taskList">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <div class="flex">
+    <div class="w-64 flex-1...">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZI3oq4ml9N65DZXcNUIOGkcwmM3GNEjvBo0_OtNgQ325wFQj6wjmh_2s2SWwgBgcsn90&usqp=CAU" alt="" width="900px" height="900px">
+
+    </div>
+    <div class="w-32 flex-1 ... text-center ">
+        <h1 class="pt-19 bold">To Do List</h1>
+         <input class="border-1 p-1 px-19 mt-7" type="text" name="" id="taskInput" placeholder="Enter your task">
+            <button onclick="addTask()" type="button" class="ms-2 text-sm font-medium">
+               <i class="fa-solid fa-plus"></i>
+            </button>
+<div id="taskList"></div>
+
+    </div>
+    </div> -->
